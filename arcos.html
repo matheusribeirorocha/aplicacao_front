@@ -19,9 +19,20 @@
     context.lineWidth = 2;
 
     //Primeiro arco:
-    //Novo path
     context.beginPath();
     context.arc(50, 50, 40, 90*Math.PI/180, 270*Math.PI/180, false);
+    context.fill();
+    context.stroke();
+
+    //Segundo arco:
+    context.beginPath();
+    context.arc(150, 50, 40, 90*Math.PI/180, 270*Math.PI/180, true);
+    context.fill();
+    context.stroke();
+
+    //Circuferência completa
+    context.beginPath();
+    context.arc(250, 50, 40, 0, 2*Math.PI);
     context.fill();
     context.stroke();
     
